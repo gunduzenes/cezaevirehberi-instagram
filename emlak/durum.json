@@ -1,5 +1,5 @@
 {
- "posts": 19,
+ "posts": 20,
  "used_topics": [
   "tapu-devri-adim-adim",
   "kira-artis-siniri",
@@ -88,9 +88,13 @@
   {
    "date": "2026-11-28",
    "post": "kentsel-donusum-sureci-adim-adim"
+  },
+  {
+   "date": "2026-11-29",
+   "post": "sozluk-15"
   }
  ],
- "gloss_i": 15,
+ "gloss_i": 18,
  "market_asof": "Ekim 2026",
  "promo_i": 2
 }

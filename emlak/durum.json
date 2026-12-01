@@ -1,5 +1,5 @@
 {
- "posts": 21,
+ "posts": 22,
  "used_topics": [
   "tapu-devri-adim-adim",
   "kira-artis-siniri",
@@ -10,7 +10,8 @@
   "satis-vaadi-sozlesmesi-ve-noter",
   "kira-uyusmazliklarinda-zorunlu-arabuluculuk",
   "aidat-ve-ortak-giderler",
-  "kentsel-donusum-sureci-adim-adim"
+  "kentsel-donusum-sureci-adim-adim",
+  "muteahhit-geciktiginde-veya-ayipli-yaptiginda"
  ],
  "log": [
   {
@@ -96,6 +97,10 @@
   {
    "date": "2026-11-30",
    "post": "promo-tanitim"
+  },
+  {
+   "date": "2026-12-01",
+   "post": "muteahhit-geciktiginde-veya-ayipli-yaptiginda"
   }
  ],
  "gloss_i": 18,

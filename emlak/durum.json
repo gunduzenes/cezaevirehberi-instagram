@@ -1,5 +1,5 @@
 {
- "posts": 22,
+ "posts": 23,
  "used_topics": [
   "tapu-devri-adim-adim",
   "kira-artis-siniri",
@@ -101,9 +101,13 @@
   {
    "date": "2026-12-01",
    "post": "muteahhit-geciktiginde-veya-ayipli-yaptiginda"
+  },
+  {
+   "date": "2026-12-02",
+   "post": "sozluk-18"
   }
  ],
- "gloss_i": 18,
+ "gloss_i": 21,
  "market_asof": "Ekim 2026",
  "promo_i": 3
 }

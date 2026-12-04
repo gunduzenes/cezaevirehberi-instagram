@@ -1,5 +1,5 @@
 {
- "posts": 18,
+ "posts": 19,
  "promo_i": 3,
  "used_topics": [
   "ilk-adimlar",
@@ -16,7 +16,8 @@
   "mektup-esya",
   "esya-cikisi",
   "saglik",
-  "aile-olaylari"
+  "aile-olaylari",
+  "tahliye"
  ],
  "used_stories": [
   "ilk-adimlar|Kurum telefonla bilgi verir mi?|tip",
@@ -107,6 +108,10 @@
   {
    "date": "2026-12-03",
    "post": "aile-olaylari"
+  },
+  {
+   "date": "2026-12-04",
+   "post": "tahliye"
   }
  ]
 }

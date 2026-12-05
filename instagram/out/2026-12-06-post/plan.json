@@ -1,8 +1,11 @@
 {
- "type": "promo",
- "promo": "promo-infaz.jpg",
+ "type": "carousel",
+ "topic": "avukat-gorusu",
  "images": [
-  "instagram/out/2026-12-06-post/promo-infaz.jpg"
+  "instagram/out/2026-12-06-post/avukat-gorusu-01.jpg",
+  "instagram/out/2026-12-06-post/avukat-gorusu-02.jpg",
+  "instagram/out/2026-12-06-post/avukat-gorusu-03.jpg",
+  "instagram/out/2026-12-06-post/avukat-gorusu-04.jpg"
  ],
- "caption": "İnfaz hesabını Cezaevi Rehberi uygulamasında yapabilirsiniz: koşullu salıverilme, denetimli serbestlik, açık cezaevine ayrılma ve cezaevinde kalınacak süre.\n\nSonuç her dosyanın kendi bilgilerine göre değişir; kesin bilgi için avukatınıza danışın.\n\nUygulama App Store'da ücretsiz. Bağlantı profilde.\n\nBilgilendirme amaçlıdır, hukuki tavsiye değildir.\n\n#cezaevi #cezaevirehberi #tutuklu #hükümlü #cezaevigörüşü #istanbul"
+ "caption": "Avukat görüşü kuralları\nVekâletname, görüşme koşulları ve istisnalar.\n\nAdım adım anlatım için kaydırın. Kaynaklar ve ayrıntılar Cezaevi Rehberi uygulamasında; bağlantı profilde.\n\nBilgilendirme amaçlıdır, hukuki tavsiye değildir.\n\n#cezaevi #cezaevirehberi #tutuklu #hükümlü #cezaevigörüşü #istanbul"
 }

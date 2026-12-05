@@ -1,5 +1,5 @@
 {
- "posts": 21,
+ "posts": 22,
  "promo_i": 4,
  "used_topics": [
   "ilk-adimlar",
@@ -18,7 +18,8 @@
   "saglik",
   "aile-olaylari",
   "tahliye",
-  "sikayet-yollari"
+  "sikayet-yollari",
+  "avukat-gorusu"
  ],
  "used_stories": [
   "ilk-adimlar|Kurum telefonla bilgi verir mi?|tip",
@@ -121,6 +122,10 @@
   {
    "date": "2026-12-05",
    "post": "promo-infaz.jpg"
+  },
+  {
+   "date": "2026-12-05",
+   "post": "avukat-gorusu"
   }
  ]
 }
